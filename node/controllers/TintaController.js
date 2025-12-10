@@ -59,7 +59,27 @@ export const createCartucho = async (req, res) => {
 // Actualizar un cartucho
 export const updateCartucho = async (req, res) => {
     try {
-        await CartuchoModel.update(req.body, {
+        const {
+            modelo,
+            sku,
+            color,
+            tipo,
+            stock_minimo_unidades,
+            es_recargable,
+            insumo_granel_id
+        } = req.body;
+
+        const dataToUpdate = {
+            modelo,
+            sku: sku === '' ? null : sku, // Manejar SKU vacío como en create
+            color,
+            tipo,
+            stock_minimo_unidades,
+            es_recargable,
+            insumo_granel_id: es_recargable ? insumo_granel_id : null
+        };
+
+        await CartuchoModel.update(dataToUpdate, {
             where: { id: req.params.id }
         });
         res.json({ "message": 'Cartucho actualizado correctamente' });
@@ -67,6 +87,8 @@ export const updateCartucho = async (req, res) => {
         res.json({ message: error.message });
     }
 };
+
+
 
 // Eliminar un cartucho
 export const deleteCartucho = async (req, res) => {

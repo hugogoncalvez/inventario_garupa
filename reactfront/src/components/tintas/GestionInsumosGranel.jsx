@@ -352,10 +352,10 @@ export const GestionInsumosGranel = () => {
                                 <StyledTableCell align='center'>Unidad</StyledTableCell>
                                 <StyledTableCell align='center'>Stock Actual</StyledTableCell>
                                 <StyledTableCell align='center'>Stock Mínimo</StyledTableCell>
-                                                                    <StyledTableCell align='center'>Acciones</StyledTableCell>
-                                                            </TableRow>
-                                                        </TableHead>
-                                                        <TableBody>
+                                <StyledTableCell align='center'>Acciones</StyledTableCell>
+                            </TableRow>
+                        </TableHead>
+                        <TableBody>
                                                             {insumosGranel.slice(page * rowsPerPage, page * rowsPerPage + rowsPerPage).map((insumo) => (
                                                                 <StyledTableRow key={insumo.id}>
                                                                     <StyledTableCell align='left'>{insumo.nombre}</StyledTableCell>

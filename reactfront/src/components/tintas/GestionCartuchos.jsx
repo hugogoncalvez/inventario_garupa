@@ -267,10 +267,10 @@ const GestionCartuchos = () => {
                                 <StyledTableCell align='center'>Recargable</StyledTableCell>
                                 <StyledTableCell align='center'>Stock Unidades</StyledTableCell>
                                 <StyledTableCell align='center'>Stock Mínimo Unidades</StyledTableCell>
-                                                                    <StyledTableCell align='center'>Acciones</StyledTableCell>
-                                                            </TableRow>
-                                                        </TableHead>
-                                                        <TableBody>
+                                <StyledTableCell align='center'>Acciones</StyledTableCell>
+                            </TableRow>
+                        </TableHead>
+                        <TableBody>
                                                             {cartuchos.slice(page * rowsPerPage, page * rowsPerPage + rowsPerPage).map((cartucho) => (
                                                                 <StyledTableRow key={cartucho.id}>
                                                                     <StyledTableCell align='left'>{cartucho.modelo}</StyledTableCell>
