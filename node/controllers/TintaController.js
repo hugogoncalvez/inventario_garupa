@@ -450,7 +450,7 @@ export const getConsumoPorArea = async (req, res) => {
             ],
             order: [
                 [Sequelize.col('impresora.area.area'), 'ASC'],
-                ['total_consumido', 'DESC']
+                [Sequelize.col('total_consumido'), 'DESC']
             ],
             raw: true
         });
@@ -530,7 +530,7 @@ export const getReporteRecargasGranel = async (req, res) => {
             order: [
                 [Sequelize.col('impresora.area.area'), 'ASC'],
                 [Sequelize.col('impresora.modelo'), 'ASC'],
-                ['total_insumo_consumido', 'DESC']
+                [Sequelize.col('total_insumo_consumido'), 'DESC']
             ],
             raw: true
         });
