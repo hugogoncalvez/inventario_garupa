@@ -37,9 +37,9 @@ const ReporteComprasPdf = (reporteData, fechaDesde, fechaHasta) => {
                 widths: ['25%', '*', '25%'],
                 body: [
                     [
-                        { image: muniLogo, width: 60, height: 70, alignment: 'center', margin: [0, 10, 0, 0], border: [false, false, false, true] },
+                        { ...muniLogo },
                         { text: 'Reporte de Compras', fontSize: 18, bold: true, alignment: 'center', margin: [0, 30, 0, 0], border: [false, false, false, true] },
-                        { image: infoLogo, width: 60, height: 70, alignment: 'center', margin: [0, 10, 0, 0], border: [false, false, false, true] }
+                        { ...infoLogo } 
                     ]
                 ]
             },

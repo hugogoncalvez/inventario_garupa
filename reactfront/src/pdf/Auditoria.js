@@ -39,12 +39,7 @@ const Auditoria = async (items) => { // Hacer la función asíncrona
             body: [
                 [
                     {
-                        image: muniLogo,
-                        width: 60,
-                        height: 70,
-                        margin: [0, 10, 0, 0],
-                        alignment: 'center',
-                        border: [false, false, false, true],
+                        ...muniLogo
 
                     },
                     {
@@ -57,12 +52,7 @@ const Auditoria = async (items) => { // Hacer la función asíncrona
 
                     },
                     {
-                        image: infoLogo,
-                        width: 60,
-                        height: 70,
-                        margin: [0, 10, 0, 0],
-                        alignment: 'center',
-                        border: [false, false, false, true],
+                        ...infoLogo
 
                     }
                 ]

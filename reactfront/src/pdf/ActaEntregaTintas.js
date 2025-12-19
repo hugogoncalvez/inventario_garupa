@@ -45,9 +45,9 @@ const ActaEntregaTintasPdf = (entregaData) => {
                 heights: [100, 100, 100],
                 body: [
                     [
-                        { image: muniLogo, width: 60, height: 70, alignment: 'center', margin: [0, 10, 0, 0], border: [false, false, false, true] },
+                        { ...muniLogo },
                         { text: 'Subdirección de Informática\nActa de Entrega de Insumos', fontSize: 18, bold: true, alignment: 'center', margin: [0, 20, 0, 0], border: [false, false, false, true] },
-                        { image: infoLogo, width: 60, height: 70, alignment: 'center', margin: [0, 10, 0, 0], border: [false, false, false, true] }
+                        { ...infoLogo }
                     ]
                 ]
             }

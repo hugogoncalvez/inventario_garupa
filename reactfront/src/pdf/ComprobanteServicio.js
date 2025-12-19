@@ -29,12 +29,7 @@ const ComprobanteServicio = async (orden) => { // Hacer la función asíncrona
             body: [
                 [
                     {
-                        image: muniLogo,
-                        width: 60,
-                        height: 70,
-                        margin: [0, 10, 0, 0],
-                        alignment: 'center',
-                        border: [false, false, false, true],
+                        ...muniLogo
                     },
                     {
                         text: 'Subdirección de Informática\nComprobante de Servicio',
@@ -45,12 +40,7 @@ const ComprobanteServicio = async (orden) => { // Hacer la función asíncrona
                         border: [false, false, false, true],
                     },
                     {
-                        image: infoLogo,
-                        width: 60,
-                        height: 70,
-                        margin: [0, 10, 0, 0],
-                        alignment: 'center',
-                        border: [false, false, false, true],
+                        ...infoLogo
                     }
                 ]
             ]
